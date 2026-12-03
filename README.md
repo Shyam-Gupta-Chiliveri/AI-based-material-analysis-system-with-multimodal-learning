@@ -16,9 +16,9 @@ Open these in a browser — no local setup required:
 
 | App | What it does | Live URL |
 |---|---|---|
-| **Agentic AI** | Materials Intelligence case desk | [https://138.2.179.154.sslip.io](https://138.2.179.154.sslip.io) |
-| **SEM classifier** | Deep learning: ductile vs brittle fracture on SEM images | [https://sem.138.2.179.154.sslip.io](https://sem.138.2.179.154.sslip.io) |
-| **RAG** | Ask ISO/DIN and metallography questions | [https://rag.138.2.179.154.sslip.io](https://rag.138.2.179.154.sslip.io) |
+| **Agentic AI** | Materials Intelligence case desk | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/) |
+| **SEM classifier** | Deep learning: ductile vs brittle fracture on SEM images | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/) |
+| **RAG** | Ask ISO/DIN and metallography questions | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) |
 | **Project page** | LinkedIn-friendly landing page | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/) |
 
 Phase 5 source: [Agentic-AI__Materials-Intelligence-MI-](https://github.com/Shyam-Gupta-Chiliveri/Agentic-AI__Materials-Intelligence-MI-)
@@ -236,19 +236,19 @@ jupyter notebook
 
 ### 2. Running Streamlit Applications
 
-Live (no install): [SEM classifier](https://sem.138.2.179.154.sslip.io) · [RAG](https://rag.138.2.179.154.sslip.io) · [Agentic AI](https://138.2.179.154.sslip.io)
+Live (no install): [SEM classifier](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/) · [RAG](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) · [Agentic AI](https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/)
 
 #### RAG Query System
 ```bash
 streamlit run apps/materials_rag_streamlit_app.py
 ```
-Local: http://localhost:8501 · Live: https://rag.138.2.179.154.sslip.io
+Local: http://localhost:8501 · Live: https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/
 
 #### SEM Image Classifier
 ```bash
 streamlit run apps/image_classifier_app.py
 ```
-Local: http://localhost:8502 · Live: https://sem.138.2.179.154.sslip.io
+Local: http://localhost:8502 · Live: https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/
 
 ---
 
@@ -611,7 +611,7 @@ streamlit run apps/materials_rag_streamlit_app.py
 
 ### 1. Materials RAG System
 **File**: `materials_rag_streamlit_app.py`  
-**Live:** [https://rag.138.2.179.154.sslip.io](https://rag.138.2.179.154.sslip.io)
+**Live:** [https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/)
 
 #### Features
 - Natural language querying of technical documents
@@ -640,7 +640,7 @@ A: [Comprehensive explanation referencing ISO 643, comparison
 
 ### 2. SEM Image Classifier
 **File**: `image_classifier_app.py`  
-**Live:** [https://sem.138.2.179.154.sslip.io](https://sem.138.2.179.154.sslip.io)
+**Live:** [https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/)
 
 #### Features
 - Drag-and-drop image upload
