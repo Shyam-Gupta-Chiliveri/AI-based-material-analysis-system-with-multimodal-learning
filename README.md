@@ -16,8 +16,8 @@ Open these in a browser — no local setup required:
 
 | App | What it does | Live URL |
 |---|---|---|
-| **Agentic AI** | Materials Intelligence case desk | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/) |
-| **SEM classifier** | Deep learning: ductile vs brittle fracture on SEM images | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/) |
+| **Agentic AI** | Materials Intelligence case desk | [https://huggingface.co/spaces/Shyam-sunder-Chiliveri/materials-intelligence](https://huggingface.co/spaces/Shyam-sunder-Chiliveri/materials-intelligence) |
+| **SEM classifier** | Deep learning: ductile vs brittle fracture on SEM images | [https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier](https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier) |
 | **RAG** | Ask ISO/DIN and metallography questions | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) |
 | **Project page** | LinkedIn-friendly landing page | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/) |
 
@@ -236,7 +236,7 @@ jupyter notebook
 
 ### 2. Running Streamlit Applications
 
-Live (no install): [SEM classifier](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/) · [RAG](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) · [Agentic AI](https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/)
+Live (no install): [SEM classifier](https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier) · [RAG](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) · [Agentic AI](https://huggingface.co/spaces/Shyam-sunder-Chiliveri/materials-intelligence)
 
 #### RAG Query System
 ```bash
@@ -248,7 +248,7 @@ Local: http://localhost:8501 · Live: https://shyam-gupta-chiliveri.github.io/ma
 ```bash
 streamlit run apps/image_classifier_app.py
 ```
-Local: http://localhost:8502 · Live: https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/
+Local: http://localhost:8502 · Live: https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier
 
 ---
 
@@ -640,7 +640,7 @@ A: [Comprehensive explanation referencing ISO 643, comparison
 
 ### 2. SEM Image Classifier
 **File**: `image_classifier_app.py`  
-**Live:** [https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/)
+**Live:** [https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier](https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier)
 
 #### Features
 - Drag-and-drop image upload
