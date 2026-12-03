@@ -18,7 +18,7 @@ Open these in a browser — no local setup required:
 |---|---|---|
 | **Agentic AI** | Materials Intelligence case desk | [https://shyam-sunder-chiliveri-materials-intelligence.hf.space](https://shyam-sunder-chiliveri-materials-intelligence.hf.space) |
 | **SEM classifier** | Deep learning: ductile vs brittle fracture on SEM images | [https://shyam-sunder-chiliveri-sem-classifier.hf.space](https://shyam-sunder-chiliveri-sem-classifier.hf.space) |
-| **RAG** | Ask ISO/DIN and metallography questions | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) |
+| **RAG** | Ask ISO/DIN and metallography questions | [https://shyam-sunder-chiliveri-materials-standards.static.hf.space](https://shyam-sunder-chiliveri-materials-standards.static.hf.space) |
 | **Project page** | LinkedIn-friendly landing page | [https://shyam-gupta-chiliveri.github.io/materials-intelligence/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/) |
 
 Phase 5 source: [Agentic-AI__Materials-Intelligence-MI-](https://github.com/Shyam-Gupta-Chiliveri/Agentic-AI__Materials-Intelligence-MI-)
@@ -236,13 +236,13 @@ jupyter notebook
 
 ### 2. Running Streamlit Applications
 
-Live (no install): [SEM classifier](https://shyam-sunder-chiliveri-sem-classifier.hf.space) · [RAG](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/) · [Agentic AI](https://shyam-sunder-chiliveri-materials-intelligence.hf.space)
+Live (no install): [SEM classifier](https://shyam-sunder-chiliveri-sem-classifier.hf.space) · [RAG](https://shyam-sunder-chiliveri-materials-standards.static.hf.space) · [Agentic AI](https://shyam-sunder-chiliveri-materials-intelligence.hf.space)
 
 #### RAG Query System
 ```bash
 streamlit run apps/materials_rag_streamlit_app.py
 ```
-Local: http://localhost:8501 · Live: https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/
+Local: http://localhost:8501 · Live: https://shyam-sunder-chiliveri-materials-standards.static.hf.space
 
 #### SEM Image Classifier
 ```bash
@@ -611,7 +611,7 @@ streamlit run apps/materials_rag_streamlit_app.py
 
 ### 1. Materials RAG System
 **File**: `materials_rag_streamlit_app.py`  
-**Live:** [https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/](https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/)
+**Live:** [https://shyam-sunder-chiliveri-materials-standards.static.hf.space](https://shyam-sunder-chiliveri-materials-standards.static.hf.space)
 
 #### Features
 - Natural language querying of technical documents
